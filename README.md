@@ -1,155 +1,40 @@
-# Soil-Health-Analysis-_-Crop-Recommendation-System
-A machine learning-based web application that analyzes basic soil conditions using soil type, pH, water availability, and season to provide preliminary crop recommendations and soil-related suggestions.
-🌱 Soil Health Analysis and Crop Recommendation System
+# Soil Health Analysis and Crop Recommendation System
 
-📌 About the Project
+Updated version of your uploaded `crop_ai_project.zip`.
 
-The Soil Health Analysis and Crop Recommendation System is a web-based Community Service Project developed to help farmers understand basic soil conditions and make better crop-selection decisions.
+## What's kept from your previous project
+- Existing `model.pkl` Decision Tree model
+- Existing soil, water, season and crop encoders (`soil.pkl`, `water.pkl`, `season.pkl`, `crop.pkl`)
+- Existing `dataset.csv`
+- Existing crop knowledge/rule-based suggestion concept
+- Existing pH screening rule (below 4.5 or above 8.5)
 
-The system analyzes important factors such as soil type, soil pH, water availability, and season. Based on these inputs, it provides preliminary crop recommendations, possible soil-related problems, and useful suggestions.
+## What's added
+- Modern responsive home page with an agriculture photograph
+- Separate Soil Analysis form and result
+- Separate Crop Recommendation form and result
+- About page
+- Feedback page (saved locally to `data/feedback.csv`)
+- English / Telugu toggle
+- Removed old single-form homepage and contact page
+- Automatic browser opening at http://127.0.0.1:5000 when started
 
-Our project focuses on supporting farmers in Kothuru Village, Eluru District, Andhra Pradesh.
+## Run on Windows
+1. Extract the ZIP file.
+2. Double-click `run.bat`.
+3. The first run creates a Python virtual environment and installs packages. Internet is needed for this first installation.
+4. The website opens in your default browser at `http://127.0.0.1:5000`.
+5. Keep the black terminal window open while using the website. Close it to stop the local server.
 
-🎯 Objectives
+If the browser does not open automatically, manually visit `http://127.0.0.1:5000`.
 
-- To understand basic soil conditions.
-- To analyze soil pH levels.
-- To consider water availability and seasonal conditions.
-- To provide preliminary crop recommendations.
-- To identify possible soil-related problems.
-- To provide useful suggestions through a simple website.
+## Important notes
+- The existing model and dataset from your uploaded project are reused; they have not been replaced with a newly verified local dataset.
+- Telugu toggle translates the website navigation, headings, buttons and selected interface text. Some generated ML/problem/suggestion text may remain in English.
+- The photo on the home page loads from Unsplash, so internet is needed to display it.
+- The pH limits are project screening rules, not universal agricultural rules.
+- This is an educational prototype. It does not perform laboratory soil testing and does not guarantee yield. Verify real farm decisions with a soil-testing laboratory and local agricultural experts.
 
-✨ Key Features
 
-- User-friendly web interface.
-- Soil type selection.
-- Soil pH analysis.
-- Water availability selection.
-- Season-based analysis.
-- Machine learning-based crop prediction.
-- Soil-related warnings and suggestions.
-- Simple and understandable result page.
-
-🛠️ Technologies Used
-
-Technology| Purpose
-Python| Backend programming
-Flask| Web application framework
-HTML| Webpage structure
-CSS| Website styling
-JavaScript| Frontend interactions
-Scikit-learn| Machine learning
-Random Forest| Crop prediction algorithm
-CSV| Dataset storage
-Joblib| Saving and loading trained models
-
-⚙️ How It Works
-
-1. The farmer enters the soil details.
-2. The system collects soil type, pH, water availability, and season.
-3. The input data is processed.
-4. The trained Random Forest model predicts a crop.
-5. Rule-based conditions check soil-related warnings and suggestions.
-6. The website displays the result.
-
-📂 Project Structure
-
-Soil-Health-Analysis/
-│
-├── app.py
-├── train.py
-├── dataset.csv
-├── requirements.txt
-├── README.md
-│
-├── templates/
-│   ├── index.html
-│   ├── soil_analysis.html
-│   └── result.html
-│
-└── static/
-    ├── css/
-    ├── js/
-    └── images/
-
-Note: The folder structure above is an example. Update it to match your actual project files.
-
-🚀 How to Run the Project
-
-Step 1: Clone the Repository
-
-git clone YOUR_GITHUB_REPOSITORY_URL
-
-Step 2: Open the Project Folder
-
-cd Soil-Health-Analysis
-
-Step 3: Create a Virtual Environment
-
-python -m venv venv
-
-Step 4: Activate the Environment
-
-For Windows:
-
-venv\Scripts\activate
-
-Step 5: Install Required Packages
-
-pip install -r requirements.txt
-
-Step 6: Train the Model
-
-If the saved model files are not included:
-
-python train.py
-
-Step 7: Run the Application
-
-python app.py
-
-Step 8: Open in Browser
-
-http://127.0.0.1:5000/
-
-👩‍💻 Team Members
-
-1. Katta Jahnavi – Team Leader
-2. Yadlapali Jayachandra
-3. Chabatula Akhila
-4. Maredu Divya Sree
-
-🙏 Project Mentor and HOD
-
-Dr. G. Chamundeswari
-
-🏫 Institution
-
-Ramachandra College of Engineering, Eluru
-
-📍 Project Location
-
-Kothuru Village, Eluru District, Andhra Pradesh, India.
-
-🔮 Future Enhancements
-
-- Integration of real-time weather information.
-- Addition of more crops and regional agricultural datasets.
-- Support for laboratory soil nutrient values.
-- Improved Telugu language support.
-- More detailed farmer-specific recommendations.
-
-⚠️ Limitations
-
-- Recommendations depend on the quality and coverage of the dataset.
-- Soil pH alone cannot determine complete soil fertility.
-- Laboratory testing is required for accurate nutrient analysis.
-- Crop recommendations are preliminary and should not replace expert agricultural advice.
-
-📜 Conclusion
-
-This project demonstrates how machine learning and web technologies can be used to support agriculture. It provides a simple platform for preliminary soil analysis and crop recommendations, helping farmers access useful soil-related information.
-
----
-
-Developed as a Community Service Project by CSE Students. 🌱
+### Feedback storage
+Submitted feedback is saved locally in `data/feedback.csv`. The application creates the `data` folder automatically on the first submission. This is local storage on the laptop running Flask, not an online cloud database.

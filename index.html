@@ -1,0 +1,213 @@
+
+{% extends "base.html" %}
+
+{% block title %}Home | SoilCare{% endblock %}
+
+{% block content %}
+
+<!-- HOMEPAGE HERO SECTION -->
+<section class="hero">
+
+    <!-- LEFT SIDE: PROJECT DETAILS -->
+    <div class="hero-text">
+
+        <span class="tag"
+              data-en="COMMUNITY SERVICE PROJECT"
+              data-te="కమ్యూనిటీ సర్వీస్ ప్రాజెక్ట్">
+            COMMUNITY SERVICE PROJECT
+        </span>
+
+        <h1
+            data-en="Soil Health Analysis and Crop Recommendation System"
+            data-te="నేల ఆరోగ్య విశ్లేషణ మరియు పంట సిఫార్సు వ్యవస్థ">
+            Soil Health Analysis and Crop Recommendation System
+        </h1>
+
+        <p
+            data-en="Understand your field conditions and explore crop suggestions using soil type, pH level, water availability and season."
+            data-te="నేల రకం, పీహెచ్ స్థాయి, నీటి లభ్యత మరియు సీజన్ ఆధారంగా మీ పొలం పరిస్థితులను తెలుసుకుని పంట సూచనలు పొందండి.">
+            Understand your field conditions and explore crop suggestions using soil type, pH level, water availability and season.
+        </p>
+
+        <!-- BUTTONS -->
+        <div class="actions">
+
+            <a class="btn mainbtn"
+               href="/soil-analysis"
+               data-en="Start Soil Analysis →"
+               data-te="నేల విశ్లేషణ ప్రారంభించండి →">
+                Start Soil Analysis →
+            </a>
+
+            <a class="btn whitebtn"
+               href="/recommend"
+               data-en="Get Crop Recommendation"
+               data-te="పంట సిఫార్సు పొందండి">
+                Get Crop Recommendation
+            </a>
+
+        </div>
+
+        <!-- SHORT DESCRIPTION -->
+        <div class="smallline"
+             data-en="🌿 Simple • Helpful • Available in English and Telugu"
+             data-te="🌿 సులభమైనది • ఉపయోగకరమైనది • తెలుగు మరియు ఇంగ్లీష్‌లో అందుబాటులో ఉంది">
+            🌿 Simple • Helpful • Available in English and Telugu
+        </div>
+
+    </div>
+
+    <!-- RIGHT SIDE: FARM PHOTO -->
+    <div class="hero-image">
+
+        <img
+            src="{{ url_for('static', filename='images/green-farm-hero.png') }}"
+            alt="Green agricultural field">
+
+        <div class="image-label">
+
+            🌱
+
+            <span
+                data-en="Healthy soil, better farming"
+                data-te="ఆరోగ్యకరమైన నేల, మెరుగైన వ్యవసాయం">
+                Healthy soil, better farming
+            </span>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- WELCOME SECTION -->
+<section class="welcome">
+
+    <div>
+
+        <span class="tag"
+              data-en="WELCOME TO SOILCARE"
+              data-te="సాయిల్‌కేర్‌కు స్వాగతం">
+            WELCOME TO SOILCARE
+        </span>
+
+        <h2
+            data-en="Make better decisions for your farm"
+            data-te="మీ పొలానికి మెరుగైన నిర్ణయాలు తీసుకోండి">
+            Make better decisions for your farm
+        </h2>
+
+        <p
+            data-en="This project combines a machine-learning model with rule-based suggestions to make agricultural information easier to understand."
+            data-te="ఈ ప్రాజెక్ట్ మెషిన్ లెర్నింగ్ నమూనా మరియు నియమ ఆధారిత సూచనలను కలిపి వ్యవసాయ సమాచారాన్ని సులభంగా అర్థం చేసుకునేలా చేస్తుంది.">
+            This project combines a machine-learning model with rule-based suggestions to make agricultural information easier to understand.
+        </p>
+
+    </div>
+
+    <div class="welcome-mark">
+
+        <strong>4</strong>
+
+        <span
+            data-en="Important field inputs"
+            data-te="ముఖ్యమైన పొలం వివరాలు">
+            Important field inputs
+        </span>
+
+        <small
+            data-en="Soil • pH • Water • Season"
+            data-te="నేల • పీహెచ్ • నీరు • సీజన్">
+            Soil • pH • Water • Season
+        </small>
+
+    </div>
+
+</section>
+
+
+<!-- HOMEPAGE FEATURE CARDS -->
+<section class="cards">
+
+    <!-- SOIL ANALYSIS -->
+    <a class="tile" href="/soil-analysis">
+
+        <span>🧪</span>
+
+        <h3
+            data-en="Soil Analysis"
+            data-te="నేల విశ్లేషణ">
+            Soil Analysis
+        </h3>
+
+        <p
+            data-en="Check possible soil and water concerns and view useful suggestions."
+            data-te="నేల మరియు నీటి సమస్యలను తెలుసుకుని ఉపయోగకరమైన సూచనలు చూడండి.">
+            Check possible soil and water concerns and view useful suggestions.
+        </p>
+
+        <b
+            data-en="Open Soil Analysis →"
+            data-te="నేల విశ్లేషణ తెరవండి →">
+            Open Soil Analysis →
+        </b>
+
+    </a>
+
+
+    <!-- CROP RECOMMENDATION -->
+    <a class="tile" href="/recommend">
+
+        <span>🌾</span>
+
+        <h3
+            data-en="Crop Recommendation"
+            data-te="పంట సిఫార్సు">
+            Crop Recommendation
+        </h3>
+
+        <p
+            data-en="Enter your field details to receive a preliminary crop suggestion."
+            data-te="మీ పొలం వివరాలను నమోదు చేసి ప్రాథమిక పంట సూచన పొందండి.">
+            Enter your field details to receive a preliminary crop suggestion.
+        </p>
+
+        <b
+            data-en="Recommend a Crop →"
+            data-te="పంటను సూచించండి →">
+            Recommend a Crop →
+        </b>
+
+    </a>
+
+
+    <!-- ABOUT PROJECT -->
+    <a class="tile" href="/about">
+
+        <span>🌿</span>
+
+        <h3
+            data-en="About the Project"
+            data-te="ప్రాజెక్ట్ గురించి">
+            About the Project
+        </h3>
+
+        <p
+            data-en="Learn about the project idea, technologies and limitations."
+            data-te="ప్రాజెక్ట్ ఆలోచన, సాంకేతికతలు మరియు పరిమితుల గురించి తెలుసుకోండి.">
+            Learn about the project idea, technologies and limitations.
+        </p>
+
+        <b
+            data-en="Know More →"
+            data-te="మరింత తెలుసుకోండి →">
+            Know More →
+        </b>
+
+    </a>
+
+</section>
+
+{% endblock %}
+
